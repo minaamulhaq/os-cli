@@ -33,4 +33,15 @@ void slash_argc_renderer(xLineCompletionEnv cenv, ReplCtx *ctx, const char *toke
 void slash_cmd_verbose(ReplCtx *ctx, const char *args);
 void slash_argc_verbose(xLineCompletionEnv cenv, ReplCtx *ctx, const char *token);
 
+/* OS Toolkit commands (libx/x/os) */
+void slash_cmd_ps(ReplCtx *ctx, const char *args);
+void slash_cmd_threads(ReplCtx *ctx, const char *args);
+void slash_cmd_mem(ReplCtx *ctx, const char *args);
+void slash_cmd_ls(ReplCtx *ctx, const char *args);
+void slash_cmd_stat(ReplCtx *ctx, const char *args);
+void slash_cmd_df(ReplCtx *ctx, const char *args);
+void slash_cmd_sched(ReplCtx *ctx, const char *args);
+void slash_cmd_ipc(ReplCtx *ctx, const char *args);
+void slash_cmd_sysmon(ReplCtx *ctx, const char *args);
+
 #endif /* MOO_CLI_SLASH_CMD_H */

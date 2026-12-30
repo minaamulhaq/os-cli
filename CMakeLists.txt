@@ -48,6 +48,7 @@ include_directories(${CMAKE_SOURCE_DIR}/libx)
 enable_testing()
 
 add_subdirectory(libx)
+add_subdirectory(libx/x/os)
 add_subdirectory(libx++)
 
 if(MOO_BUILD_APPS)

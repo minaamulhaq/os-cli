@@ -86,6 +86,15 @@ static const SlashCmd g_slash_cmds[] = {
   {"/renderer", "set output renderer (md | raw)", slash_cmd_renderer, slash_argc_renderer},
   {"/verbose", "toggle tool output verbosity (/verbose on | off)", slash_cmd_verbose,
    slash_argc_verbose},
+  {"/ps", "list running processes (/ps [n])", slash_cmd_ps, nullptr},
+  {"/threads", "thread & mutex demo (/threads [t] [iters])", slash_cmd_threads, nullptr},
+  {"/mem", "show memory usage from /proc/meminfo", slash_cmd_mem, nullptr},
+  {"/ls", "list directory entries (/ls [path])", slash_cmd_ls, nullptr},
+  {"/stat", "show file metadata (/stat <path>)", slash_cmd_stat, nullptr},
+  {"/df", "show disk usage (/df [path])", slash_cmd_df, nullptr},
+  {"/sched", "CPU scheduling (/sched fcfs|sjf|rr|prio [q])", slash_cmd_sched, nullptr},
+  {"/ipc", "IPC demo (/ipc pipe|shm|mq [msg])", slash_cmd_ipc, nullptr},
+  {"/sysmon", "show system monitor overview", slash_cmd_sysmon, nullptr},
 };
 static const size_t g_slash_cmds_count = sizeof(g_slash_cmds) / sizeof(g_slash_cmds[0]);
 
