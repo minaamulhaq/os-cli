@@ -12,7 +12,7 @@
 
 static void print_help(void) {
   printf(
-      "=== moo OS Toolkit (Pure C) ===\n"
+      "=== oscli OS Toolkit (Pure C) ===\n"
       "Commands:\n"
       "  ps [n]                - Process Management (list processes)\n"
       "  threads [t] [iters]   - Thread Management & Mutex demo\n"
@@ -72,7 +72,7 @@ int main(void) {
   print_help();
   char line[512];
   for (;;) {
-    printf("\nmoo-os> ");
+    printf("\noscli> ");
     fflush(stdout);
     if (!fgets(line, sizeof(line), stdin)) break;
     if (strncmp(line, "exit", 4) == 0) break;

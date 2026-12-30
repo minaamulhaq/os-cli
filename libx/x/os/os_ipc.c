@@ -48,7 +48,7 @@ static int demo_pipe(const char *msg, char *buf, size_t cap) {
 }
 
 static int demo_shm(const char *msg, char *buf, size_t cap) {
-  const char *shm_name = "/moo_os_shm_demo";
+  const char *shm_name = "/oscli_shm_demo";
   int fd = shm_open(shm_name, O_CREAT | O_RDWR, 0600);
   if (fd < 0) return snprintf(buf, cap, "error: shm_open() failed\n");
 
