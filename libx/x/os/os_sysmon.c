@@ -10,14 +10,16 @@ int xOsSysmonFormat(char *buf, size_t cap) {
   double uptime_sec = 0.0;
   FILE *fp = fopen("/proc/uptime", "r");
   if (fp) {
-    fscanf(fp, "%lf", &uptime_sec);
+    if (fscanf(fp, "%lf", &uptime_sec) != 1) uptime_sec = 0.0;
     fclose(fp);
   }
 
   double load1 = 0.0, load5 = 0.0, load15 = 0.0;
   fp = fopen("/proc/loadavg", "r");
   if (fp) {
-    fscanf(fp, "%lf %lf %lf", &load1, &load5, &load15);
+    if (fscanf(fp, "%lf %lf %lf", &load1, &load5, &load15) != 3) {
+      load1 = load5 = load15 = 0.0;
+    }
     fclose(fp);
   }
 

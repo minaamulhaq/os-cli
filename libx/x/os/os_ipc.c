@@ -21,7 +21,10 @@ static int demo_pipe(const char *msg, char *buf, size_t cap) {
   }
   if (pid == 0) {
     close(fd[0]);
-    write(fd[1], msg, strlen(msg));
+    if (write(fd[1], msg, strlen(msg)) < 0) {
+      close(fd[1]);
+      _exit(1);
+    }
     close(fd[1]);
     _exit(0);
   }
