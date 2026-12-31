@@ -16,7 +16,7 @@ add_library(xagent ${X_LIB_TYPE} ${XAGENT_SOURCES} ${XAGENT_HEADERS})
 find_package(Cjson REQUIRED)
 
 target_link_libraries(xagent
-                      PUBLIC  xbase xnet xhttp
+                      PUBLIC  xbase xnet xhttp xos
                       PRIVATE Cjson::Cjson)
 
 message(STATUS "xagent: LLM agent core enabled "
